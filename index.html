@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>CricRate Live</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+    <!-- TOP BAR -->
+
+    <div class="top-bar">
+
+        <div class="live">
+
+            <span class="dot"></span>
+
+            LIVE MATCH
+
+        </div>
+
+        <div class="match-name">
+
+            CSK vs RCB
+
+        </div>
+
+    </div>
+
+    <!-- SCOREBOARD -->
+
+    <div class="scoreboard">
+
+        <div class="team">
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/en/2/2e/Chennai_Super_Kings_Logo.svg">
+
+            <h2>CSK</h2>
+
+        </div>
+
+        <div class="score-section">
+
+            <h1 id="mainScore">
+                0/0
+            </h1>
+
+            <p id="oversText">
+                0.0 Overs
+            </p>
+
+            <span class="target">
+                Target: 0
+            </span>
+
+        </div>
+
+        <div class="team">
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/en/4/49/Royal_Challengers_Bengaluru_Logo.svg">
+
+            <h2>RCB</h2>
+
+        </div>
+
+    </div>
+
+    <!-- INPUTS -->
+
+    <div class="input-panel">
+
+        <input
+        type="number"
+        id="runs"
+        placeholder="Runs">
+
+        <input
+        type="number"
+        id="wickets"
+        placeholder="Wickets">
+
+        <input
+        type="text"
+        id="overs"
+        placeholder="Overs (15.2)">
+
+        <input
+        type="number"
+        id="targetInput"
+        placeholder="Target">
+
+        <button onclick="calculateMatch()">
+
+            Update Match
+
+        </button>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats">
+
+        <div class="stat-box">
+
+            <h3 id="rr">0.00</h3>
+
+            <p>Required RR</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h3 id="prediction">0</h3>
+
+            <p>Predicted Score</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h3 id="win">0%</h3>
+
+            <p>Win Chance</p>
+
+        </div>
+
+    </div>
+
+    <!-- STATUS -->
+
+    <div class="commentary">
+
+        <i class="fa-solid fa-microphone-lines"></i>
+
+        <p id="status">
+
+            Welcome to CricRate Live!
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
